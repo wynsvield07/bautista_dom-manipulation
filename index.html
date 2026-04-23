@@ -1,0 +1,56 @@
+<body>
+
+<!-- Banner -->
+<div id="banner" style="padding:20px; border:2px solid black; background:#f5f5dc;">
+   <h2>Hi there! I'm Nash Wynsjohn.</h2>
+   
+   <ul id="itemList">
+       <li>Travel the world</li>
+       <li>Be in peace with my existence.</li>
+       <li>Build my dream life</li>
+   </ul>
+</div>
+
+<br>
+
+<!-- Input -->
+<input type="text" id="newItem" placeholder="Enter new item">
+
+<!-- Buttons -->
+<br><br>
+<button onclick="addItem()">Add New Item</button>
+<button onclick="changeFont()">Change Font</button>
+<button onclick="makeBold()">Make Bold</button>
+
+<script>
+
+// Function to add new item
+function addItem() {
+   let input = document.getElementById("newItem").value;
+
+   if(input === "") {
+       alert("Please enter something!");
+       return;
+   }
+
+   let li = document.createElement("li");
+   li.textContent = input;
+
+   document.getElementById("itemList").appendChild(li);
+
+   document.getElementById("newItem").value = ""; // clear input
+}
+
+// Function to change font
+function changeFont() {
+   document.getElementById("itemList").style.fontFamily = "Courier New";
+}
+
+// Function to make text bold
+function makeBold() {
+   document.getElementById("itemList").style.fontWeight = "bold";
+}
+
+</script>
+
+</body>
